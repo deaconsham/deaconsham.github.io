@@ -14,13 +14,6 @@ function Connect() {
                 <a href="https://linkedin.com/in/deacon-sham" target="_blank" rel="noopener noreferrer">
                     LinkedIn
                 </a>
-                <a
-                    href="https://drive.google.com/file/d/197gBnQ1InF8JcjICA3ipaPhwepgRXzaI/view?usp=sharing"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                >
-                    Resume
-                </a>
                 <a href="mailto:deacon.sham@uwaterloo.ca">
                     deacon.sham@uwaterloo.ca
                 </a>

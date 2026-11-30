@@ -1,4 +1,3 @@
-import LineBadge from './LineBadge'
 const projects = [
     {
         name: 'Operating System Kernel',
@@ -36,6 +35,16 @@ const projects = [
         url: 'https://devpost.com/software/bentogelion',
     },
     {
+        name: 'Neutron Spallation for Plant Imaging',
+        desc: 'CERN competition proposal for imaging roots',
+        url: 'https://drive.google.com/file/d/1_hZcXXUuiEEpk5c30tf_nx93MtQ0l20w/view',
+    },
+    {
+        name: 'Optical Rotation Polarimeter',
+        desc: 'Laser polarimeter for sucrose solutions',
+        url: 'https://drive.google.com/file/d/1NBZx34pf4z2Zml0IkhP32ywyQnhFJXy2/view',
+    },
+    {
         name: 'Particle Detection for Medical Imaging',
         desc: 'Top 10% CERN competition proposal',
         url: 'https://drive.google.com/file/d/18i8jgXv7321wLO_pFvskjW6e5mcL3_Rw/view?usp=sharing',
@@ -47,7 +56,7 @@ function Projects() {
         <section id="projects" className="section projects-section">
             <h2 className="section-label">
                 PROJECTS
-                <LineBadge section="projects" />
+                <span className="ttc-badge" style={{ backgroundColor: '#b933ad' }}>4</span>
             </h2>
             <ul className="project-list">
                 {projects.map((project) => (
